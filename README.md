@@ -75,6 +75,7 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 | [KentVu/kanji-decomposition](https://github.com/KentVu/kanji-decomposition) | Small kanji decomposition tool/database based on RADKFILE. | Free | GPL-3.0 |
 | [cjkvi-ids-unicode](https://github.com/Transfusion/cjkvi-ids-unicode) | Unicode-only conversion of CJKVI IDS data for easier processing in modern pipelines. | Free | Products GPL-2.0-or-later; code dual MIT/GPL-2.0-or-later |
 | [kanji.sh](https://github.com/rionlabs/kanji.sh) | Printable kanji worksheet generator by JLPT, grade, WaniKani level, frequency, and custom lists. | Free | MIT |
+| [KanjiDraw printable worksheets](https://kanjidraw.com/worksheets/) | Printable kana and kanji writing sheets by JLPT level and Japanese school grade. | Free | Proprietary; no open license specified |
 | [ichimiginikarasu](https://github.com/makemeunsee/ichimiginikarasu) | Tool for generating printable kanji flashcards automatically. | Free | License file present; verify exact license |
 
 ---
@@ -83,7 +84,14 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 
 | Resource | Description | Access | License / Terms |
 |---|---|---:|---|
-| [KanjiDraw.com](https://kanjidraw.com/) | Browser-based kanji drawing and puzzle site for practicing strokes, readings, kana, and kanji levels. | Free to access | License not specified |
+| [KanjiDraw.com](https://kanjidraw.com/) | Kanji writing practice in the browser: draw each stroke in order with validation, learn readings and meanings through JLPT N5–N1 levels, plus hiragana/katakana, graded reading texts, grammar and an SRS vocabulary builder; English, Russian and French. | Freemium | Proprietary; no open license specified |
+| [KanjiDraw Japanese ↔ English translator](https://kanjidraw.com/translator-jp-en/) | Japanese-English translator ([EN → JP](https://kanjidraw.com/translator-en-jp/)) with alternative translations, furigana/romaji/kana output, word meanings, and links to kanji and grammar; French and Russian directions too. | Freemium | Proprietary; no open license specified |
+| [KanjiDraw Dictionary](https://kanjidraw.com/dictionary/) | Japanese dictionary of 6,400+ kanji and 22,000+ words with stroke order, components, radicals, readings, example sentences and audio; search by kanji, kana, romaji or meaning. | Free | Built on KANJIDIC2/JMdict (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0) and Tatoeba; site content proprietary |
+| [KanjiDraw Japanese verb conjugation](https://kanjidraw.com/conjugation/) | Conjugates any Japanese verb typed in kanji, kana or romaji, and recognises conjugated forms. | Free | Proprietary; no open license specified |
+| [KanjiDraw browser extension](https://chromewebstore.google.com/detail/bfmmfhmbodflcabgjfbpdonfhceehcif) | Chrome extension: Shift+click any Japanese word for a dictionary card, and see the words you are learning underlined on any page. | Free | Proprietary; no open license specified |
+| [Kanji Maestro for iOS](https://apps.apple.com/app/kanji-maestro-write-kanji/id6826387034) | Mobile app for writing kanji, hiragana and katakana by hand, with offline practice, mini-games and flashcard sets. From the KanjiDraw team. | Freemium | Proprietary |
+| [Kanji Maestro for Android](https://play.google.com/store/apps/details?id=com.kanjimaestro.app) | Android version of Kanji Maestro: handwriting practice for kanji and kana, offline study, mini-games and flashcards. | Freemium | Proprietary |
+| [KanjiMaestro](https://kanjimaestro.com/) | Japanese example sentences from Mozilla Common Voice with native audio, readings, and English/Russian translations, browsable by kanji and JLPT N5–N1 vocabulary. | Free | Audio from Common Voice (CC0); site license not specified |
 | [obfusk/kanjidraw](https://github.com/obfusk/kanjidraw) | Python library and GUI for handwritten kanji recognition using stroke data derived from KanjiVG. | Free | AGPL-3.0 code; stroke database based on KanjiVG CC BY-SA data |
 | [TraceKanji](https://github.com/sicfran774/TraceKanji) | Kanji study tool with handwriting recognition, SRS-style custom decks, KanjiVG strokes, and KanjiAPI data. | Free | GPL-3.0 |
 | [Kanji Dojo](https://kanji-dojo.com/) | Open-source multiplatform kanji learning app with SRS, handwriting practice, offline use, and thousands of characters. | Freemium | GPL-3.0; free core content, optional paid extras |
@@ -118,7 +126,9 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 | [Tofugu: Learn Kanji with Radicals and Mnemonics](https://www.tofugu.com/japanese/kanji-radicals-mnemonic-method/) | Practical free guide to learning kanji through radicals, stories, and mnemonics. | Free | License not specified |
 | [Wasabi: 51 Key Radicals](https://wasabi-jpn.com/magazine/japanese-lessons/just-51-key-radicals-how-to-memorize-kanji/) | Free guide to important kanji radicals, meanings, and examples. | Free | License not specified |
 | [Hanabira Radical Guide](https://hanabira.org/radicals) | Complete kanji radicals guide with meanings and stroke counts. | Free | Project has MIT code and Creative Commons content terms; verify page-level terms |
+| [KanjiDraw Radicals](https://kanjidraw.com/radicals/) | Kangxi radical pages with Japanese names, positions, member kanji highlighted stroke by stroke, and nested component trees from KanjiVG. | Free | Proprietary site; KanjiVG data CC BY-SA 3.0 |
 | [Kanjijo etymology guide](https://kanjijo.com/blog/kanji-etymology-origins.html) | Free article explaining historical kanji formation, oracle-bone origins, and phonosemantic characters. | Free | License not specified |
+| [ReadMeJapan: Kanji (漢字)](https://readmejapan.com/culture/kanji/) | Long-form introduction to kanji: how they were borrowed from China, how they sit beside kana in a sentence, how their components hint at meaning and sound. | Free | License not specified |
 | [Ichiyo kanji origins article](https://ichilearning.com/origins-of-kanji/) | Free article explaining how kanji characters were created and classified. | Free | License not specified |
 | [KanjiDamage radicals](https://www.kanjidamage.com/) | Radical/component reference integrated with KanjiDamage's mnemonics and kanji ordering. | Free | License not specified |
 | [Learn Kanji Through Real Etymology](https://learn.japanology.nl/kanji-learning.php) | Etymology-focused learning course with sample kanji and full JLPT coverage behind a paid/freemium model. | Freemium / paid | Proprietary; no open license specified |
@@ -165,6 +175,7 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 | [Awesome Japanese](https://github.com/yudataguy/Awesome-Japanese) | Curated GitHub list of Japanese learning resources, including kanji-related tools, apps, decks, and dictionaries. | Free | License not clearly surfaced |
 | [Awesome Japanese Learning Resources](https://github.com/ailanguagetutor/awesome-japanese-learning-resources) | Curated list of Japanese-learning materials and tooling; useful for discovering adjacent kanji resources. | Free | Apache-2.0 |
 | [Learning Japanese resource list](https://github.com/dubeyanant/Learning-Japanese) | GitHub resource list referencing KanjiDamage, WaniKani, RTK, KLC, Anki decks, and other study materials. | Free | License not clearly surfaced |
+| [ReadMeJapan](https://readmejapan.com/) | Long-form reading on 100 topics of Japanese culture (wabi-sabi, kintsugi, shodō, kanji and more) for language learners, in English, Russian, and French. | Free | License not specified |
 
 ---
 
