@@ -102,6 +102,7 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 | [Kanji Mastery](https://kanji-mastery.com/) | Free web-based JLPT kanji practice tool with meanings, readings, stroke order, and example sentences. | Free | License not specified |
 | [PracticeKanji](https://www.practicekanji.com/) | Customizable kanji learning app with thousands of kanji and vocabulary items. | Free to use | License not specified |
 | [Kanji Garden](https://www.tofugu.com/japanese-learning-resources-database/kanji-garden/) | Mnemonic-based SRS kanji learning web app covering thousands of kanji. | Free to access | License not specified |
+| [Karasu no Kanji](https://karasu-no-kanji.web.app/) | Brazilian Portuguese kanji study site with JLPT-level lists, flashcards, quizzes, and handwriting practice. | Free | License not specified |
 | [Kanshudo](https://www.kanshudo.com/) | Large Japanese learning site with kanji lessons, flashcards, games, and kanji study tools. | Free core / freemium | Proprietary; no open license specified |
 | [WaniKani](https://www.wanikani.com/) | Popular radicals-kanji-vocabulary SRS app using mnemonics and spaced repetition. | Freemium / paid subscription | Proprietary; no open license for content |
 | [Manji](https://github.com/Livinglist/Manji) | Mobile Japanese dictionary/study app with handwriting recognition, image kanji extraction, cards, and quizzes. | Free | MIT |
