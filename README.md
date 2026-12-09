@@ -106,6 +106,7 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 | [WaniKani](https://www.wanikani.com/) | Popular radicals-kanji-vocabulary SRS app using mnemonics and spaced repetition. | Freemium / paid subscription | Proprietary; no open license for content |
 | [Manji](https://github.com/Livinglist/Manji) | Mobile Japanese dictionary/study app with handwriting recognition, image kanji extraction, cards, and quizzes. | Free | MIT |
 | [jiten](https://github.com/obfusk/jiten) | Android/CLI/web Japanese dictionary with kanji dictionary, handwritten recognition, and stroke-order support. | Free | AGPL-3.0 |
+| [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/) | macOS Japanese reader with optional furigana and vocabulary review that keeps each word with the sentence it came from. | Free | MIT code; content and dictionaries have separate terms |
 | [Furigana Maker](https://github.com/aiktb/furiganamaker) | Browser extension adding furigana to Japanese text with JLPT-aware filtering. | Free | MIT |
 | [Fun With Kanji](https://f-droid.org/packages/krillefear.funwithkanji/) | Open-source Android app for studying radicals and the Joyo kanji with dictionary/search features. | Free | MPL-2.0 |
 | [DaKanji](https://github.com/CaptainDario/DaKanji) | Japanese study app with offline dictionary, drawing recognition, furigana, and kanji-related features. | Free | License not clearly surfaced; verify repository |
