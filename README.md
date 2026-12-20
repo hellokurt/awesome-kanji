@@ -32,6 +32,7 @@ A curated list of open-source libraries, datasets, learning tools, etymology res
 |---|---|---:|---|
 | [KanjiVG](https://kanjivg.tagaini.net/) | Canonical SVG stroke-order and stroke-group dataset for Japanese kanji, useful for animation, recognition, worksheets, and component analysis. | Free | CC BY-SA 3.0 |
 | [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) | EDRDG XML dictionary with readings, meanings, radicals, stroke counts, grades, frequency, and metadata for thousands of kanji. | Free | CC BY-SA 4.0 |
+| [Tadoru Kanji Reading Counts](https://tadoruapp.com/data/) | Reading frequencies for 2,221 kanji (4,742 readings) from Tadoru’s sentence pool in CSV and JSON, with worked examples and attribution to EDRDG KANJIDIC2 and JMdict. | Free | CC BY-SA 4.0 |
 | [Kanji alive data/media](https://github.com/kanjialive/kanji-data-media) | Open data package behind Kanji alive: radicals, kanji metadata, audio, and SVG animations for pedagogically selected kanji. | Free | CC BY 4.0 |
 | [Kanji alive web app / API source](https://github.com/kanjialive/kanji-web-app) | Web app and public API for searching kanji by meaning, readings, stroke count, radicals, grade, and study lists. | Free | Apache-2.0 code; Creative Commons data/media |
 | [Kanji alive MCP server](https://github.com/kanjialive/kanjialive-mcp-server) | MCP server exposing Kanji alive kanji/radical data to AI tools and agents. | Free API tier | MIT code; CC BY 4.0 data/media |
